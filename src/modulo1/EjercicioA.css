@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap");
+
+body {
+  margin: 0;
+  background-color: #f9fafb;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+}
+
+.perfil {
+  box-sizing: border-box;
+  font-family: "Bricolage Grotesque", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  height: 600PX;
+  margin: 0;
+  padding: 1.5rem 5rem;
+  border: 1px solid #00a6fb;
+  border-radius: 1rem;
+  background-color: #04040e;
+  color: #000000;
+  text-align: center;
+  box-shadow: 30px 40px 80px rgb(0, 0, 0);
+}
+
+.perfil__marco {
+  width: 300px;
+  height: 300px;
+  margin: 0 auto;
+  border-radius: 50%;
+  overflow: hidden;
+  cursor: pointer;
+  border: 3px solid #00a6fb;
+}
+
+.perfil__imagen {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease-in-out;
+}
+
+.perfil__marco:hover .perfil__imagen {
+  transform: scale(1.1);
+}
+
+.perfil__nombre {
+  margin: 1rem 0 0.35rem;
+  color: #00a6fb;
+  font-size: 4rem;
+}
+
+.perfil__profesion {
+  margin: 0.25rem 0;
+  font-weight: 600;
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+.perfil__ciudad {
+  font-size: 1.5rem;
+  margin: 0.25rem 0;
+  color: #6b7280;
+}

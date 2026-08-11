@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Caveat:wght@400..700&family=Merienda:wght@300..900&family=Viga&display=swap');
+
+body {
+  background-color: #8d99ae;
+  margin: 0;
+  padding: 0;
+}
+
+.producto {
+  box-sizing: border-box;
+  font-family: "Merienda", cursive, "Bricolage Grotesque", sans-serif;
+  width: min(100%, 520px);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  border: 1px solid #00a6fb;
+  border-radius: 1rem;
+  background-color: #000000;
+  color: #ffffff;
+  text-align: center;
+  box-shadow: 0 20px 50px rgb(0 0 0 / 35%);
+}
+
+.productoMarco {
+  width: min(100%, 320px);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+}
+
+.productoImagen {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.4s ease-in-out;
+}
+
+.productoNombre {
+  margin: 0;
+  color: #00a6fb;
+  font-size: 2.5rem;
+}
+
+.productoPrecio {
+  margin: 0.75rem 0;
+  color: #e60101;
+  font-size: 1.5rem;
+  font-weight: 900;
+}
+
+.precioNuevo {
+  color: #368f8b;
+}
+
+.productoDescripcion {
+  margin: 5 0 1.25rem;
+  color: #7c7070;
+  font-weight: 800;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.productoBoton {
+  padding: 0.75rem 1.5rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background-color: #00a6fb;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.productoBoton:hover {
+  background-color: #1478ca;
+}
+
+.productoMarco:hover .productoImagen {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.caro {
+  display: block;
+  margin-top: 1rem;
+  color: #000000;
+  font-weight: 900;
+  background-color: #e60101;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+}
+
+.barato {
+  display: block;
+  margin-top: 1rem;
+  color: #000000;
+  font-weight: 900;
+  background-color: #01d170;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+}
